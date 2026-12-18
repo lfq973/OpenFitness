@@ -1,0 +1,16 @@
+{
+  "name": "openfitness-motion",
+  "private": true,
+  "version": "1.0.2",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test-poses.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  }
+}

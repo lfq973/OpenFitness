@@ -1,0 +1,8 @@
+// Fork settings. Keep a stable app ID to retain your own on-device records.
+PRODUCT_BUNDLE_IDENTIFIER = org.openfitness.community.ios
+DISPLAY_NAME = OpenFitness
+MARKETING_VERSION = 1.0.2
+CURRENT_PROJECT_VERSION = 3
+DEVELOPMENT_TEAM =
+CODE_SIGN_STYLE = Automatic
+#include? "Local.xcconfig"

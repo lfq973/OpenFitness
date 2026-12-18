@@ -1,0 +1,88 @@
+OpenFitness — 3D 人体模型来源与许可
+
+作品 / Work: Male Body Muscular System - Anatomy Study
+原作者 / Creator: Ruslan Gadzhiev (ruslangadzhiev)
+原作 / Original work:
+https://sketchfab.com/3d-models/male-body-muscular-system-anatomy-study-991eb96938be4d0d8fadee241a1063d3
+作者主页 / Creator profile: https://sketchfab.com/ruslangadzhiev
+
+该人体模型由原作者以 Creative Commons Attribution 4.0 International
+(CC BY 4.0) 许可发布。须保留署名和许可说明，并标示修改。
+License: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+此前改编对原模型进行了坐标归一化、网格分组、骨骼绑定与蒙皮、
+银灰主体和三角肌高亮材质调整，加入了原创训练短裤、器械与动作动画。
+本 App 的动作、器械和配色改编不代表原作者对本 App 或训练安排的认可。
+Prior changes: coordinate normalization, mesh grouping, skeleton rigging
+and skinning, silver-gray body and highlighted deltoid materials, and original
+training shorts, equipment, and exercise animation. No endorsement by the original
+creator is implied.
+
+原始模型的 CC BY 4.0 权利不受本 App 其他条款限制。
+The underlying model remains available under CC BY 4.0. Other terms applying
+to this App do not restrict the rights granted for this model by that license.
+
+公开 GitHub 镜像下载地址 / Public GitHub mirror used for this copy:
+https://media.githubusercontent.com/media/ticnutai/human-model-viewer/main/public/models/sketchfab/male-body-muscular-system-anatomy-study-991eb96938be4d0d8fadee241a1063d3/model.glb
+原作和许可证以原作者 Sketchfab 发布页为准，镜像仓库作者不是模型原作者。
+The mirror repository owner is not the model creator.
+
+原始下载 / Downloaded source: male-body-muscular-system-anatomy-study.glb
+Size: 5869916 bytes
+SHA-256: d007c4cf431e49febcd481da37f0f9a070e70c97c5c8d628224a34b79763e3d5
+许可证据 / License evidence:
+https://api.sketchfab.com/v3/models/991eb96938be4d0d8fadee241a1063d3
+Verified: 2026-10-10. Official model metadata names Ruslan Gadzhiev as creator
+and CC Attribution / Creative Commons Attribution / by / CC BY 4.0 as license.
+
+完整许可文本见随附 MuscleModel-LICENSE.txt。 / Full license: MuscleModel-LICENSE.txt.
+
+
+2026-10-11 更新：全计划共用肌肉骨架，新增左右独立握拳／开掌形态、
+动作分区高亮、原创力量／有氧／活动度／恢复动作和器械。
+Updates: shared skeletal athlete for all exercises, independent left/right grip and
+open-palm morphs, broad instructional target-region colors, and original procedural
+strength, aerobic, mobility and recovery choreography and equipment.
+Target colors indicate broad instructional regions, not physiological activation.
+
+2026-10-11 服装更新：本项目自行制作贴身炭灰训练短裤，使用独立的左右裤腿
+拓扑与裆部连接，绑定 root、spine、thigh.L、thigh.R，加入橙色细侧缝。
+新服装统一用于 athlete-full、lateral-raise、lean-away、hammer-curl 四个模型，
+替换旧服装并移除被新服装深度遮盖的人体面，保留原有骨架、动作与肌肉形变。
+此次更新未新增外部素材或第三方许可证，原人体模型的上述署名与 CC BY 4.0
+许可继续适用。
+Clothing update: original fitted charcoal training shorts with distinct left/right
+leg topology, a connected crotch, root/spine/thigh.L/thigh.R skinning, and fine
+orange side seams. The same garment replaces the old shorts in athlete-full,
+lateral-raise, lean-away and hammer-curl. Deeply covered body faces were removed;
+the existing skeleton, animation and muscle morphs were retained. No additional
+external assets or third-party licenses were introduced. The attribution and
+CC BY 4.0 license for the underlying anatomical model remain applicable.
+
+2026-10-26 更新：原创悬垂举腿与地面俯卧撑动作轨迹，复用已署名人体与自制服装。
+Updates: original hanging leg raise and floor push-up choreography, using the
+credited anatomical model and existing original training shorts. No new third-party model assets.
+
+
+2026-12-03 V3 更新：新增原创平凳卧推、上斜及站姿哑铃弯举、双手单铃过顶
+臂屈伸、弹力带三头下压、胸托反向飞鸟、肱三头肌伸展、徒手髋铰链轨迹及器械。
+人体、短裤、原有骨骼与历史动画未改变，继续适用上列署名与许可证。
+V3 update: eight original exercise recipes and procedural equipment. Existing
+human meshes, training shorts, skeletons and historical animations are unchanged.
+No new third-party model, image, video or animation assets were introduced.
+
+2026-12-14 更新
+原版本改编骨骼解算、关节姿态和器械，重新渲染 78 张动作预览图和 7 张训练日封面。
+人体模型、短裤和三项独立动画沿用已署名版本。封面、预览和动画继续适用上述署名。
+2026-12-14 update
+New joint frames, limb motion, training props, 78 previews and seven daily covers.
+All are based on the credited Ruslan Gadzhiev anatomy model under CC BY 4.0.
+
+OpenFitness 版本
+只打包 athlete-full 肌肉人体和动作海报。新增基于同一骨架的双侧平举、扶架倾斜侧平举和锤式弯举。改编渲染器、重绘离线动作分步图。肌肉着色仅供理解。
+OpenFitness ships athlete-full and its derived exercise imagery. This edition adapts the viewer, adds three arm motions on the shared rig and renders offline previews. This anatomy mesh and its derived imagery retain the CC BY 4.0 license and attribution above.
+
+2026-12-18 OpenFitness 头部更新
+保留 Ruslan Gadzhiev 的躯干和四肢肌肉结构，重新裁切颈部并调整蒙皮。新头部由项目自带的 MakeHuman CC0 面部网格塑形，来源见 ../motion/credits.txt。主体色调从银灰调为暖灰。改编后的肌肉模型及其截图、海报和分步图继续保留上述作者署名、改编记录和 CC BY 4.0 许可。
+OpenFitness retained Ruslan Gadzhiev’s torso and limb anatomy, trimmed and reskinned the neck, and fitted a head reshaped from the bundled MakeHuman CC0 mesh (see ../motion/credits.txt). The viewer now uses warm gray in place of silver gray. The adapted anatomy model, screenshots, posters and step images retain the attribution, modification history and CC BY 4.0 license above.

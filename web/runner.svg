@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 238 247" fill="none">
+<defs>
+ <linearGradient id="hair" x1="0.2" y1="0.1" x2="0.8" y2="0.8"><stop stop-color="#343139"/><stop offset=".57" stop-color="#201d24"/><stop offset="1" stop-color="#131319"/></linearGradient>
+ <linearGradient id="skin" x1=".15" y1="0" x2=".9" y2=".95"><stop stop-color="#ffdbc0"/><stop offset=".54" stop-color="#ffad7e"/><stop offset="1" stop-color="#bf5a3c"/></linearGradient>
+ <linearGradient id="arm" x1=".04" y1="0" x2=".96" y2=".72"><stop stop-color="#ffe2c7"/><stop offset=".58" stop-color="#f6ae87"/><stop offset="1" stop-color="#d96d4d"/></linearGradient>
+ <linearGradient id="kit" x2=".97" y2=".33"><stop stop-color="#fff6e9"/><stop offset=".59" stop-color="#f7eee4"/><stop offset="1" stop-color="#bcabae"/></linearGradient>
+</defs>
+<!-- Hair lifted behind the athlete -->
+<path d="M139 49C156 14 177 24 200 44Q222 64 247 46Q235 66 207 67Q236 78 248 70Q215 97 181 63C177 66 198 90 217 91Q186 92 168 65L149 51Z" fill="url(#hair)"/>
+<path d="M148 43Q170 19 192 43T234 59Q213 69 189 50T148 43" fill="#5d4242"/>
+<path d="M158 39Q171 28 191 43M188 64Q215 90 240 75" stroke="#d08458" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M141 39Q152 38 158 52L152 61L138 48Z" fill="#fa6b38"/>
+<!-- far arm, body and clothing -->
+<path d="M112 119Q91 127 77 156L41 219L29 247H67L104 201Z" fill="#b45b44"/>
+<path d="M73 194L58 225L51 247H158L171 198L149 173Z" fill="url(#skin)"/>
+<path d="M116 195L154 184L163 222L155 245L63 225Q105 226 116 195" fill="#b65a42"/>
+<path d="M56 222L161 240L166 250H45Z" fill="#25242a"/>
+<path d="M84 104Q108 110 112 89L143 66Q142 94 171 109C176 130 162 145 142 162L80 150L100 120Q111 110 84 104" fill="url(#skin)"/>
+<path d="M94 99L132 77Q123 110 111 114L105 109Z" fill="#ac513d"/>
+<path d="M125 107L158 104L176 110C197 128 175 182 166 215Q135 219 62 200L65 188Q53 169 76 155L96 131L103 116L110 112Q111 153 123 139Q133 126 125 107" fill="url(#kit)"/>
+<path d="M98 149Q113 129 105 116L103 119Q101 135 84 151C76 160 88 155 98 149" fill="#fff"/>
+<path d="M68 183Q84 194 115 172C134 160 140 132 141 121L177 120L166 215L76 203Z" fill="#b4a5a6"/>
+<path d="M62 190Q112 205 169 202L166 218Q117 218 60 203Z" fill="#232127"/>
+<path d="M66 195Q105 207 141 206" stroke="#69606a" stroke-width="2"/>
+<path d="M91 160H96L87 174H82ZM98 160H102L94 174H89Z" fill="#fb6f3a"/>
+<!-- face in profile -->
+<path d="M88 46Q75 55 76 67L78 72Q78 75 68 84Q66 87 77 88L76 93L78 95L76 98L79 101Q78 111 87 110L106 106Q130 100 139 76L132 40Z" fill="url(#skin)"/>
+<path d="M89 100L104 93L115 80Q114 99 99 104L87 109L78 106Z" fill="#ee926d"/>
+<path d="M77 93Q84 94 87 92Q85 96 78 96" fill="#ad4439"/>
+<path d="M80 70Q89 69 94 73L81 73L78 71Z" fill="#462b2c"/>
+<path d="M79 64Q89 60 98 68Q90 64 79 66Z" fill="#2c2125"/>
+<path d="M76 68Q68 46 88 30Q103 14 133 26Q157 33 156 56C156 79 146 80 147 92L131 82L124 70L109 70Q97 56 88 50L83 55Q75 62 76 68" fill="url(#hair)"/>
+<path d="M80 50Q91 22 119 28Q145 31 152 45C141 36 123 38 108 33Q94 31 80 50" fill="#674743"/>
+<path d="M89 45C106 39 110 57 138 51Q106 50 95 38Q126 44 145 43C133 43 118 33 101 35Z" fill="#3d343a"/>
+<path d="M78 46Q99 12 133 27" stroke="#ffad77" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M88 47Q68 62 73 74M147 73Q140 90 160 98" stroke="#20191e" stroke-width="2" stroke-linecap="round"/>
+<path d="M111 73Q114 62 122 64C132 69 118 90 109 84Z" fill="#f39e77"/>
+<path d="M116 74Q119 68 122 70" stroke="#9e4837" stroke-width="2" stroke-linecap="round"/>
+<circle cx="116" cy="75" r="5.2" fill="#fff8ef"/>
+<path d="M115 76L114 84" stroke="#ffede2" stroke-width="4.5" stroke-linecap="round"/>
+<!-- shoulder and forward arm -->
+<path d="M163 109C188 109 196 131 184 152Q176 169 153 187L106 222Q89 233 74 222L31 184L42 167L90 191L129 134Q141 109 163 109Z" fill="url(#arm)"/>
+<path d="M187 140Q185 165 124 210L106 222Q89 234 75 222L42 194L76 211Q89 220 100 211L142 177Q169 172 187 140" fill="#c7654c"/>
+<path d="M93 198L126 160L109 191L88 208L52 183Z" fill="#ffdbb9"/>
+<path d="M128 141Q145 100 173 113Q146 113 128 141" fill="#fff0cf"/>
+<path d="M41 169L41 157L38 149Q36 146 34 150L32 157L19 148Q15 147 14 151L10 154L8 159L9 166L21 180L33 187Z" fill="url(#arm)"/>
+<path d="M14 151L22 157M10 155L18 162M9 161L16 167" stroke="#bb6349" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M28 185L43 165L54 172L39 193Z" fill="#29232b"/>
+<rect x="35" y="169" width="15" height="17" rx="4" transform="rotate(31 42 178)" fill="#44404a"/>
+<path d="M41 173L46 176L42 181" stroke="#ff8440" stroke-width="2" stroke-linecap="round"/>
+</svg>

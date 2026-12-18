@@ -1,0 +1,7 @@
+xcuserdata/
+*.xcuserstate
+Local.xcconfig
+*.mobileprovision
+*.p12
+build/
+DerivedData/

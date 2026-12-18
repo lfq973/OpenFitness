@@ -1,0 +1,432 @@
+{
+  "format": "openfitness/1",
+  "id": "custom",
+  "title": "我的十五分钟",
+  "weeks": 2,
+  "description": "从散步开始，用猫牛式和坐姿呼吸放松，再慢走五分钟。可以编辑成自己的短课表。",
+  "customExercises": [
+    {
+      "id": "quietBreath",
+      "name": "坐姿呼吸",
+      "target": "呼吸放松",
+      "action": "坐稳，放松双肩，按舒适的节奏自然呼吸。",
+      "control": "留意吸气与呼气的节奏，保持轻松。",
+      "avoid": "避免憋气。"
+    }
+  ],
+  "days": [
+    {
+      "kind": "recovery",
+      "title": "晨间舒展",
+      "focus": "自由练习",
+      "sections": [
+        {
+          "title": "轻松走",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        },
+        {
+          "title": "舒展",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_gym_catCow",
+              "exerciseId": "gym_catCow",
+              "sets": 1,
+              "reps": [
+                6,
+                6
+              ]
+            },
+            {
+              "slotId": "s_quietBreath",
+              "exerciseId": "quietBreath",
+              "sets": 1,
+              "seconds": 60
+            },
+            {
+              "slotId": "s_chestStretch",
+              "exerciseId": "chestStretch",
+              "sets": 1,
+              "seconds": 20,
+              "perSide": true
+            }
+          ]
+        },
+        {
+          "title": "收尾",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk_2",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "recovery",
+      "title": "晨间舒展",
+      "focus": "自由练习",
+      "sections": [
+        {
+          "title": "轻松走",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        },
+        {
+          "title": "舒展",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_gym_catCow",
+              "exerciseId": "gym_catCow",
+              "sets": 1,
+              "reps": [
+                6,
+                6
+              ]
+            },
+            {
+              "slotId": "s_quietBreath",
+              "exerciseId": "quietBreath",
+              "sets": 1,
+              "seconds": 60
+            },
+            {
+              "slotId": "s_chestStretch",
+              "exerciseId": "chestStretch",
+              "sets": 1,
+              "seconds": 20,
+              "perSide": true
+            }
+          ]
+        },
+        {
+          "title": "收尾",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk_2",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "recovery",
+      "title": "晨间舒展",
+      "focus": "自由练习",
+      "sections": [
+        {
+          "title": "轻松走",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        },
+        {
+          "title": "舒展",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_gym_catCow",
+              "exerciseId": "gym_catCow",
+              "sets": 1,
+              "reps": [
+                6,
+                6
+              ]
+            },
+            {
+              "slotId": "s_quietBreath",
+              "exerciseId": "quietBreath",
+              "sets": 1,
+              "seconds": 60
+            },
+            {
+              "slotId": "s_chestStretch",
+              "exerciseId": "chestStretch",
+              "sets": 1,
+              "seconds": 20,
+              "perSide": true
+            }
+          ]
+        },
+        {
+          "title": "收尾",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk_2",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "recovery",
+      "title": "晨间舒展",
+      "focus": "自由练习",
+      "sections": [
+        {
+          "title": "轻松走",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        },
+        {
+          "title": "舒展",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_gym_catCow",
+              "exerciseId": "gym_catCow",
+              "sets": 1,
+              "reps": [
+                6,
+                6
+              ]
+            },
+            {
+              "slotId": "s_quietBreath",
+              "exerciseId": "quietBreath",
+              "sets": 1,
+              "seconds": 60
+            },
+            {
+              "slotId": "s_chestStretch",
+              "exerciseId": "chestStretch",
+              "sets": 1,
+              "seconds": 20,
+              "perSide": true
+            }
+          ]
+        },
+        {
+          "title": "收尾",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk_2",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "recovery",
+      "title": "晨间舒展",
+      "focus": "自由练习",
+      "sections": [
+        {
+          "title": "轻松走",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        },
+        {
+          "title": "舒展",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_gym_catCow",
+              "exerciseId": "gym_catCow",
+              "sets": 1,
+              "reps": [
+                6,
+                6
+              ]
+            },
+            {
+              "slotId": "s_quietBreath",
+              "exerciseId": "quietBreath",
+              "sets": 1,
+              "seconds": 60
+            },
+            {
+              "slotId": "s_chestStretch",
+              "exerciseId": "chestStretch",
+              "sets": 1,
+              "seconds": 20,
+              "perSide": true
+            }
+          ]
+        },
+        {
+          "title": "收尾",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk_2",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "recovery",
+      "title": "晨间舒展",
+      "focus": "自由练习",
+      "sections": [
+        {
+          "title": "轻松走",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        },
+        {
+          "title": "舒展",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_gym_catCow",
+              "exerciseId": "gym_catCow",
+              "sets": 1,
+              "reps": [
+                6,
+                6
+              ]
+            },
+            {
+              "slotId": "s_quietBreath",
+              "exerciseId": "quietBreath",
+              "sets": 1,
+              "seconds": 60
+            },
+            {
+              "slotId": "s_chestStretch",
+              "exerciseId": "chestStretch",
+              "sets": 1,
+              "seconds": 20,
+              "perSide": true
+            }
+          ]
+        },
+        {
+          "title": "收尾",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk_2",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "recovery",
+      "title": "晨间舒展",
+      "focus": "自由练习",
+      "sections": [
+        {
+          "title": "轻松走",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        },
+        {
+          "title": "舒展",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_gym_catCow",
+              "exerciseId": "gym_catCow",
+              "sets": 1,
+              "reps": [
+                6,
+                6
+              ]
+            },
+            {
+              "slotId": "s_quietBreath",
+              "exerciseId": "quietBreath",
+              "sets": 1,
+              "seconds": 60
+            },
+            {
+              "slotId": "s_chestStretch",
+              "exerciseId": "chestStretch",
+              "sets": 1,
+              "seconds": 20,
+              "perSide": true
+            }
+          ]
+        },
+        {
+          "title": "收尾",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk_2",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

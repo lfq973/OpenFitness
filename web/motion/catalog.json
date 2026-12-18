@@ -1,0 +1,237 @@
+{
+  "walk": {
+    "id": "walk",
+    "title": "轻松走",
+    "duration": 2,
+    "view": "angle",
+    "muscles": [
+      "Calves",
+      "Quadriceps"
+    ]
+  },
+  "brisk": {
+    "id": "brisk",
+    "title": "稍快走",
+    "duration": 1.4,
+    "view": "angle",
+    "muscles": [
+      "Calves",
+      "Glutes"
+    ]
+  },
+  "wallSlide": {
+    "id": "wallSlide",
+    "title": "靠墙滑手",
+    "duration": 5,
+    "view": "angle",
+    "muscles": [
+      "Shoulders",
+      "Back"
+    ]
+  },
+  "sitStand": {
+    "id": "sitStand",
+    "title": "坐凳起立",
+    "duration": 5,
+    "view": "angle",
+    "muscles": [
+      "Quadriceps",
+      "Glutes"
+    ]
+  },
+  "rowBare": {
+    "id": "rowBare",
+    "title": "胸托空手划船",
+    "duration": 5,
+    "view": "angle",
+    "muscles": [
+      "Back",
+      "Arms"
+    ]
+  },
+  "wallPush": {
+    "id": "wallPush",
+    "title": "墙面俯卧撑",
+    "duration": 5,
+    "view": "angle",
+    "muscles": [
+      "Chest",
+      "Arms"
+    ]
+  },
+  "bridge": {
+    "id": "bridge",
+    "title": "仰卧臀桥",
+    "duration": 5,
+    "view": "side",
+    "muscles": [
+      "Glutes",
+      "Hamstrings"
+    ]
+  },
+  "heelSlide": {
+    "id": "heelSlide",
+    "title": "仰卧脚跟滑动",
+    "duration": 5,
+    "view": "side",
+    "muscles": [
+      "Core"
+    ]
+  },
+  "chestStretch": {
+    "id": "chestStretch",
+    "title": "门框胸肌拉伸",
+    "duration": 8,
+    "view": "angle",
+    "muscles": [
+      "Chest"
+    ]
+  },
+  "hipStretch": {
+    "id": "hipStretch",
+    "title": "扶墙髋前侧拉伸",
+    "duration": 8,
+    "view": "angle",
+    "muscles": [
+      "Leggings"
+    ]
+  },
+  "squat": {
+    "id": "squat",
+    "title": "坐凳深蹲",
+    "duration": 5,
+    "view": "angle",
+    "muscles": [
+      "Quadriceps",
+      "Glutes"
+    ]
+  },
+  "row": {
+    "id": "row",
+    "title": "胸托哑铃划船",
+    "duration": 5,
+    "view": "angle",
+    "muscles": [
+      "Back",
+      "Arms"
+    ]
+  },
+  "wallPlus": {
+    "id": "wallPlus",
+    "title": "墙面俯卧撑加前推",
+    "duration": 5,
+    "view": "angle",
+    "muscles": [
+      "Chest",
+      "Shoulders"
+    ]
+  },
+  "march": {
+    "id": "march",
+    "title": "仰卧交替抬脚",
+    "duration": 5,
+    "view": "side",
+    "muscles": [
+      "Core"
+    ]
+  },
+  "hinge": {
+    "id": "hinge",
+    "title": "靠墙屈髋",
+    "duration": 5,
+    "view": "angle",
+    "muscles": [
+      "Glutes",
+      "Hamstrings"
+    ]
+  },
+  "splitSquat": {
+    "id": "splitSquat",
+    "title": "扶墙分腿浅蹲",
+    "duration": 5,
+    "view": "angle",
+    "muscles": [
+      "Quadriceps",
+      "Glutes"
+    ]
+  },
+  "quadSlide": {
+    "id": "quadSlide",
+    "title": "四点跪姿滑腿",
+    "duration": 5,
+    "view": "side",
+    "muscles": [
+      "Core",
+      "Glutes"
+    ]
+  },
+  "openBook": {
+    "id": "openBook",
+    "title": "侧卧开书式",
+    "duration": 8,
+    "view": "overhead",
+    "muscles": [
+      "Back",
+      "Chest"
+    ]
+  },
+  "breathing": {
+    "id": "breathing",
+    "title": "仰卧呼吸",
+    "duration": 8,
+    "view": "side",
+    "muscles": [
+      "Core"
+    ]
+  },
+  "rdl": {
+    "id": "rdl",
+    "title": "哑铃罗马尼亚硬拉",
+    "muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "view": "hinge",
+    "duration": 5
+  },
+  "floorPress": {
+    "id": "floorPress",
+    "title": "哑铃地板卧推",
+    "muscles": [
+      "Chest",
+      "Arms"
+    ],
+    "view": "press",
+    "duration": 5
+  },
+  "lateralRaise": {
+    "id": "lateralRaise",
+    "title": "哑铃侧平举",
+    "muscles": [
+      "Shoulders"
+    ],
+    "view": "front",
+    "duration": 5
+  },
+  "inclineWalk": {
+    "id": "inclineWalk",
+    "title": "跑步机坡度走",
+    "muscles": [
+      "Glutes",
+      "Quadriceps",
+      "Calves"
+    ],
+    "view": "treadmill",
+    "duration": 1.08
+  },
+  "gobletSquat": {
+    "id": "gobletSquat",
+    "title": "抱铃触凳深蹲",
+    "muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "view": "angle",
+    "duration": 5
+  }
+}

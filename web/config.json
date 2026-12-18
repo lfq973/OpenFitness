@@ -1,0 +1,13 @@
+{
+  "name": "OpenFitness",
+  "androidId": "org.openfitness.community.android",
+  "version": "1.0.2",
+  "defaultPlan": "home",
+  "templates": ["home", "beginner", "strength", "custom"],
+  "defaultTheme": "ember",
+  "themes": [
+    {"id": "ember", "name": "竞速橙", "accent": "#ff7944", "hue": 0},
+    {"id": "tide", "name": "海岸蓝", "accent": "#6dcaff", "hue": 183},
+    {"id": "pine", "name": "青松绿", "accent": "#64dbab", "hue": 135}
+  ]
+}

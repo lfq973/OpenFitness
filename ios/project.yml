@@ -1,0 +1,51 @@
+name: OpenFitness
+options:
+  deploymentTarget:
+    iOS: "17.0"
+  developmentLanguage: zh-Hans
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    TARGETED_DEVICE_FAMILY: "1"
+    SUPPORTS_MACCATALYST: NO
+    SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+targets:
+  OpenFitness:
+    type: application
+    platform: iOS
+    configFiles:
+      Debug: OpenFitness.xcconfig
+      Release: OpenFitness.xcconfig
+    sources:
+      - path: Sources
+      - path: ../web
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        INFOPLIST_FILE: Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
+  OpenFitnessUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: OpenFitness
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: org.openfitness.community.ios.uitests
+        TEST_TARGET_NAME: OpenFitness
+schemes:
+  OpenFitness:
+    build:
+      targets:
+        OpenFitness: all
+        OpenFitnessUITests: [test]
+    run:
+      config: Debug
+    test:
+      gatherCoverageData: false
+      targets: [OpenFitnessUITests]

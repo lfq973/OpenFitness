@@ -1,0 +1,22 @@
+OpenFitness · 女性运动员 3D
+
+本模块完全离线，未使用付费素材、视频素材或云端渲染服务。
+
+1. Three.js 0.180.0
+Copyright © 2010–2025 Three.js authors.
+License: MIT. 完整许可见 ThreeJS-LICENSE.txt。
+https://github.com/mrdoob/three
+
+2. MakeHuman 基础人体、女性/肌肉形态目标与 game_engine 骨骼权重数据
+License: CC0 1.0 Universal. 完整许可见 MakeHuman-CC0.txt。
+https://github.com/makehumancommunity/makehuman
+https://github.com/makehumancommunity/mpfb2
+使用的是基础网格及数据资产，不包含 MakeHuman 的 AGPL 应用程序源码。
+女性运动员由 CC0 中性基础网格、成年女性形态和肌肉形态组合生成。
+男女运动员的头部共用这套 CC0 面部网格，分别重新塑形。男模躯干和四肢沿用 Ruslan Gadzhiev 的肌肉模型，相关模型和动作图的 CC BY 4.0 署名与改编记录见 ../anatomy/MuscleModel-NOTICE.txt。
+
+3. 本模块自制内容
+运动背心、贴身运动长裤、运动鞋、马尾发型、器械、灯光、肌群提示配色、动作轨迹及渲染海报由本项目制作。
+橙色表示动作涉及的主要肌群，仅供示意。
+
+居家基础模型生成脚本、动作源码和源数据位于 tools/motion。两套基础模型位于 tools/portrait/base，头部生成和检查脚本位于 tools/portrait。

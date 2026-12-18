@@ -1,0 +1,41 @@
+import groovy.json.JsonSlurper
+
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+
+def shared = rootProject.file('../web')
+def brand = new JsonSlurper().parse(new File(shared, 'config.json'), 'UTF-8')
+def configuredAppTitle = System.getenv('OF_APP_NAME') ?: brand.name
+
+android {
+    namespace 'org.openfitness.community.android'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId = System.getenv('OF_APP_ID') ?: brand.androidId ?: 'org.openfitness.community.android'
+        minSdk 26
+        targetSdk 35
+        versionCode = (System.getenv('OF_VERSION_CODE') ?: '3').toInteger()
+        versionName = System.getenv('OF_VERSION_NAME') ?: brand.version
+        resValue 'string', 'app_name', configuredAppTitle
+    }
+
+    buildTypes {
+        debug {
+            // Studio has its own signing key. Install next to the CLI build.
+            applicationIdSuffix '.preview'
+        }
+    }
+
+    sourceSets {
+        main.assets.srcDirs = [shared]
+    }
+    androidResources {
+        noCompress += ['glb', 'webp']
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

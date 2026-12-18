@@ -1,0 +1,524 @@
+{
+  "format": "openfitness/1",
+  "id": "beginner",
+  "title": "轻量入门",
+  "weeks": 4,
+  "description": "从一把稳固的椅子和一面墙开始。力量日之间穿插散步和放松。",
+  "progression": {
+    "fromWeek": 3,
+    "firstItems": 2
+  },
+  "days": [
+    {
+      "kind": "strength",
+      "title": "全身入门",
+      "focus": "练习动作控制",
+      "sections": [
+        {
+          "title": "热身",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 180
+            },
+            {
+              "slotId": "s_wallSlide",
+              "exerciseId": "wallSlide",
+              "sets": 1,
+              "reps": [
+                6,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "title": "基础力量",
+          "minutes": 15,
+          "items": [
+            {
+              "slotId": "s_sitStand",
+              "exerciseId": "sitStand",
+              "sets": 1,
+              "reps": [
+                8,
+                10
+              ],
+              "rest": 75
+            },
+            {
+              "slotId": "s_wallPush",
+              "exerciseId": "wallPush",
+              "sets": 1,
+              "reps": [
+                6,
+                8
+              ],
+              "rest": 75
+            },
+            {
+              "slotId": "s_bridge",
+              "exerciseId": "bridge",
+              "sets": 1,
+              "reps": [
+                8,
+                10
+              ],
+              "rest": 60
+            },
+            {
+              "slotId": "s_heelSlide",
+              "exerciseId": "heelSlide",
+              "sets": 1,
+              "reps": [
+                5,
+                8
+              ],
+              "rest": 60,
+              "perSide": true
+            }
+          ]
+        },
+        {
+          "title": "轻松走",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk_2",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        },
+        {
+          "title": "放松",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_chestStretch",
+              "exerciseId": "chestStretch",
+              "sets": 2,
+              "seconds": 25,
+              "perSide": true
+            },
+            {
+              "slotId": "s_hipStretch",
+              "exerciseId": "hipStretch",
+              "sets": 2,
+              "seconds": 25,
+              "perSide": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "walk",
+      "title": "轻快步行",
+      "focus": "按舒适节奏完成",
+      "sections": [
+        {
+          "title": "热身",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        },
+        {
+          "title": "有氧训练",
+          "minutes": 15,
+          "items": [
+            {
+              "slotId": "s_brisk",
+              "exerciseId": "brisk",
+              "sets": 1,
+              "seconds": 900
+            }
+          ]
+        },
+        {
+          "title": "减速",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk_2",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        },
+        {
+          "title": "放松",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_chestStretch",
+              "exerciseId": "chestStretch",
+              "sets": 2,
+              "seconds": 25,
+              "perSide": true
+            },
+            {
+              "slotId": "s_hipStretch",
+              "exerciseId": "hipStretch",
+              "sets": 2,
+              "seconds": 25,
+              "perSide": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "recovery",
+      "title": "主动恢复",
+      "focus": "慢走与舒展",
+      "sections": [
+        {
+          "title": "轻松走",
+          "minutes": 20,
+          "items": [
+            {
+              "slotId": "s_walk",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 1200
+            }
+          ]
+        },
+        {
+          "title": "活动度",
+          "minutes": 10,
+          "items": [
+            {
+              "slotId": "s_gym_catCow",
+              "exerciseId": "gym_catCow",
+              "sets": 1,
+              "reps": [
+                8,
+                8
+              ]
+            },
+            {
+              "slotId": "s_openBook",
+              "exerciseId": "openBook",
+              "sets": 1,
+              "reps": [
+                6,
+                6
+              ],
+              "perSide": true
+            },
+            {
+              "slotId": "s_breathing",
+              "exerciseId": "breathing",
+              "sets": 1,
+              "seconds": 120
+            },
+            {
+              "slotId": "s_hipStretch",
+              "exerciseId": "hipStretch",
+              "sets": 2,
+              "seconds": 20,
+              "perSide": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "strength",
+      "title": "全身入门",
+      "focus": "练习动作控制",
+      "sections": [
+        {
+          "title": "热身",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 180
+            },
+            {
+              "slotId": "s_wallSlide",
+              "exerciseId": "wallSlide",
+              "sets": 1,
+              "reps": [
+                6,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "title": "基础力量",
+          "minutes": 15,
+          "items": [
+            {
+              "slotId": "s_sitStand",
+              "exerciseId": "sitStand",
+              "sets": 1,
+              "reps": [
+                8,
+                10
+              ],
+              "rest": 75
+            },
+            {
+              "slotId": "s_wallPush",
+              "exerciseId": "wallPush",
+              "sets": 1,
+              "reps": [
+                6,
+                8
+              ],
+              "rest": 75
+            },
+            {
+              "slotId": "s_bridge",
+              "exerciseId": "bridge",
+              "sets": 1,
+              "reps": [
+                8,
+                10
+              ],
+              "rest": 60
+            },
+            {
+              "slotId": "s_heelSlide",
+              "exerciseId": "heelSlide",
+              "sets": 1,
+              "reps": [
+                5,
+                8
+              ],
+              "rest": 60,
+              "perSide": true
+            }
+          ]
+        },
+        {
+          "title": "轻松走",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk_2",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        },
+        {
+          "title": "放松",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_chestStretch",
+              "exerciseId": "chestStretch",
+              "sets": 2,
+              "seconds": 25,
+              "perSide": true
+            },
+            {
+              "slotId": "s_hipStretch",
+              "exerciseId": "hipStretch",
+              "sets": 2,
+              "seconds": 25,
+              "perSide": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "walk",
+      "title": "轻快步行",
+      "focus": "按舒适节奏完成",
+      "sections": [
+        {
+          "title": "热身",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        },
+        {
+          "title": "有氧训练",
+          "minutes": 15,
+          "items": [
+            {
+              "slotId": "s_brisk",
+              "exerciseId": "brisk",
+              "sets": 1,
+              "seconds": 900
+            }
+          ]
+        },
+        {
+          "title": "减速",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_walk_2",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 300
+            }
+          ]
+        },
+        {
+          "title": "放松",
+          "minutes": 5,
+          "items": [
+            {
+              "slotId": "s_chestStretch",
+              "exerciseId": "chestStretch",
+              "sets": 2,
+              "seconds": 25,
+              "perSide": true
+            },
+            {
+              "slotId": "s_hipStretch",
+              "exerciseId": "hipStretch",
+              "sets": 2,
+              "seconds": 25,
+              "perSide": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "recovery",
+      "title": "主动恢复",
+      "focus": "慢走与舒展",
+      "sections": [
+        {
+          "title": "轻松走",
+          "minutes": 20,
+          "items": [
+            {
+              "slotId": "s_walk",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 1200
+            }
+          ]
+        },
+        {
+          "title": "活动度",
+          "minutes": 10,
+          "items": [
+            {
+              "slotId": "s_gym_catCow",
+              "exerciseId": "gym_catCow",
+              "sets": 1,
+              "reps": [
+                8,
+                8
+              ]
+            },
+            {
+              "slotId": "s_openBook",
+              "exerciseId": "openBook",
+              "sets": 1,
+              "reps": [
+                6,
+                6
+              ],
+              "perSide": true
+            },
+            {
+              "slotId": "s_breathing",
+              "exerciseId": "breathing",
+              "sets": 1,
+              "seconds": 120
+            },
+            {
+              "slotId": "s_hipStretch",
+              "exerciseId": "hipStretch",
+              "sets": 2,
+              "seconds": 20,
+              "perSide": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "recovery",
+      "title": "主动恢复",
+      "focus": "慢走与舒展",
+      "sections": [
+        {
+          "title": "轻松走",
+          "minutes": 15,
+          "items": [
+            {
+              "slotId": "s_walk",
+              "exerciseId": "walk",
+              "sets": 1,
+              "seconds": 900
+            }
+          ]
+        },
+        {
+          "title": "活动度",
+          "minutes": 10,
+          "items": [
+            {
+              "slotId": "s_gym_catCow",
+              "exerciseId": "gym_catCow",
+              "sets": 1,
+              "reps": [
+                8,
+                8
+              ]
+            },
+            {
+              "slotId": "s_openBook",
+              "exerciseId": "openBook",
+              "sets": 1,
+              "reps": [
+                6,
+                6
+              ],
+              "perSide": true
+            },
+            {
+              "slotId": "s_breathing",
+              "exerciseId": "breathing",
+              "sets": 1,
+              "seconds": 120
+            },
+            {
+              "slotId": "s_hipStretch",
+              "exerciseId": "hipStretch",
+              "sets": 2,
+              "seconds": 20,
+              "perSide": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
