@@ -114,7 +114,8 @@
       const sections = d.sections.map((sec) => {
         let extra = 0;
         const items = sec.items.map((i) => {
-          const ex = lookup(p, i.exerciseId);
+          const ex = lookup(p, i.exerciseId),
+            builtin = own(guide, i.exerciseId);
           const [reps = 0, hi = 0] = i.reps || [];
           const strength = !!(reps && own(i, 'rest'));
           let sets = i.sets;
@@ -136,8 +137,8 @@
             move: i.exerciseId,
             motionId: ex.motionId || '',
             name: ex.name,
-            custom: ex.motionId ? null : ex,
-            source: ex.motionId ? null : p.id,
+            custom: builtin ? null : ex,
+            source: builtin ? null : p.id,
             sets,
             reps,
             maxReps: strength ? hi : 0,

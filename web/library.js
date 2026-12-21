@@ -83,13 +83,14 @@ function searchBox() {
 }
 const motionType = (ex) =>
   !ex.motionId ? '文字' : ex.motionId.startsWith('anatomy:') ? '肌肉示范' : '居家示范';
+const isCustomMove = (ex) => !Plan.guide[ex.id];
 function searchContent() {
   const matches = allMoves().filter((ex) => {
     const text = [ex.name, ex.target, ex.equipment, ex.id, motionType(ex)].join(' ').toLowerCase();
     return (
       text.includes(lastSearch.trim().toLowerCase()) &&
       (libraryFilter === 'all' ||
-        (libraryFilter === 'own' ? !ex.motionId : muscles[libraryFilter].test(text)))
+        (libraryFilter === 'own' ? isCustomMove(ex) : muscles[libraryFilter].test(text)))
     );
   });
   const results = matches
@@ -139,7 +140,7 @@ function libInfo(id) {
         .filter(([, v]) => v)
         .map(([k, v]) => `<div><b>${k}</b><p>${esc(v)}</p></div>`)
         .join('')}</div>` +
-      (!ex.motionId && browseMode === 'browse'
+      (isCustomMove(ex) && browseMode === 'browse'
         ? btn('deleteCustom', '从动作库移除', 'danger wide', id)
         : '')
   );

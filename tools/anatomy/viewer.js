@@ -49,7 +49,21 @@ const reps = {
   standingAbWheel:wheel,abWheel:[...wheel.slice(0,3),'回到跪姿'],
   inclineCurl:curl,dumbbellCurl:curl,'hammerCurl':curl,
   overheadTriceps:['伸肘上推','上臂稳定','缓慢屈肘','回到起点'],
-  tricepsPushdown:['伸肘下压','短暂停留','控制回放','肘贴身侧']
+  tricepsPushdown:['伸肘下压','短暂停留','控制回放','肘贴身侧'],
+  ogBarbellBench:lift,ogMachineDeclinePress:lift,
+  ogDumbbellFly:['向中间夹拢','顶端夹紧','控制展开','回到起点'],
+  ogCablePushdown:['伸肘下压','底端分开停顿','控制回放','肘贴身侧'],
+  ogLatPulldown:['沉肩下拉','拉向上胸','控制还原','手臂伸直'],
+  ogNeutralGripPulldown:['沉肩下拉','拉向上胸','控制还原','手臂伸直'],
+  ogNeutralGripRow:['向后拉向肋部','夹紧肩胛','控制还原','手臂伸直'],
+  ogMachineSingleArmRow:row,
+  ogReversePecDeck:['向后向外打开','顶峰停顿','控制还原','回到起点'],
+  ogHipAbduction:['双腿向外打开','末端停顿','控制合拢','回到起点'],
+  ogBarbellSquat:['缓慢下蹲','底部稳定','蹬地站起','站直还原'],
+  ogLegExtension:['伸膝抬起','顶端停顿','控制下放','回到起点'],
+  ogHipAdduction:['双腿向内夹紧','顶峰停顿','控制打开','回到起点'],
+  ogCableCrunch:['向下卷腹','底部停顿','控制还原','保持髋部稳定'],
+  ogBarbellCurl:curl
 };
 const alternating = {
   'lateralRaise':['肘带动上抬','缓慢下放'],'leanAway':['肘带动上抬','缓慢下放'],

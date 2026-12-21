@@ -1,0 +1,254 @@
+{
+  "format": "openfitness/1",
+  "id": "week",
+  "title": "健身教练 · 五练周计划",
+  "weeks": 12,
+  "description": "胸肩三头 / 背肩二头 / 腿腹三分化：周四主动恢复，周五周六重复前两个力量日，周日可选强化腹肌、肩和手臂。",
+  "days": [
+    {
+      "kind": "strength",
+      "title": "胸 · 肩中束 · 三头",
+      "focus": "胸肌 / 肩中束 / 肱三头肌",
+      "sections": [
+        {
+          "title": "热身",
+          "minutes": 6,
+          "items": [
+            { "slotId": "s_walk", "exerciseId": "walk", "sets": 1, "seconds": 180 },
+            { "slotId": "s_wallSlide", "exerciseId": "wallSlide", "sets": 1, "reps": [8, 8] },
+            { "slotId": "s_openBook", "exerciseId": "openBook", "sets": 1, "reps": [6, 6], "perSide": true }
+          ]
+        },
+        {
+          "title": "力量训练",
+          "minutes": 45,
+          "items": [
+            { "slotId": "s_barbellBench", "exerciseId": "og_barbellBench", "sets": 4, "reps": [6, 10], "rest": 120 },
+            { "slotId": "s_inclinePress", "exerciseId": "gym_inclinePress", "sets": 4, "reps": [8, 12], "rest": 90 },
+            { "slotId": "s_declinePress", "exerciseId": "og_machineDeclinePress", "sets": 3, "reps": [10, 15], "rest": 90 },
+            { "slotId": "s_dumbbellFly", "exerciseId": "og_dumbbellFly", "sets": 3, "reps": [10, 15], "rest": 60 },
+            { "slotId": "s_lateralRaise", "exerciseId": "gym_lateralRaise", "sets": 4, "reps": [12, 20], "rest": 60 },
+            { "slotId": "s_cablePushdown", "exerciseId": "og_cablePushdown", "sets": 3, "reps": [10, 15], "rest": 60 }
+          ]
+        },
+        {
+          "title": "放松",
+          "minutes": 6,
+          "items": [
+            { "slotId": "s_chestStretch", "exerciseId": "gym_chestStretch", "sets": 2, "seconds": 30, "perSide": true },
+            { "slotId": "s_tricepsStretch", "exerciseId": "gym_tricepsStretch", "sets": 2, "seconds": 30, "perSide": true },
+            { "slotId": "s_rearShoulderStretch", "exerciseId": "gym_crossBodyShoulderStretch", "sets": 2, "seconds": 30, "perSide": true }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "strength",
+      "title": "背 · 肩后束 · 二头",
+      "focus": "背阔肌 / 肩后束 / 肱二头肌",
+      "sections": [
+        {
+          "title": "热身",
+          "minutes": 6,
+          "items": [
+            { "slotId": "s_walk", "exerciseId": "walk", "sets": 1, "seconds": 180 },
+            { "slotId": "s_catCow", "exerciseId": "gym_catCow", "sets": 1, "reps": [8, 8] },
+            { "slotId": "s_openBook", "exerciseId": "openBook", "sets": 1, "reps": [6, 6], "perSide": true }
+          ]
+        },
+        {
+          "title": "力量训练",
+          "minutes": 50,
+          "items": [
+            { "slotId": "s_latPulldown", "exerciseId": "og_latPulldown", "sets": 4, "reps": [8, 12], "rest": 90 },
+            { "slotId": "s_neutralRow", "exerciseId": "og_neutralGripRow", "sets": 4, "reps": [8, 12], "rest": 90 },
+            { "slotId": "s_neutralPulldown", "exerciseId": "og_neutralGripPulldown", "sets": 3, "reps": [10, 15], "rest": 90 },
+            { "slotId": "s_singleArmRow", "exerciseId": "og_machineSingleArmRow", "sets": 3, "reps": [10, 15], "rest": 60, "perSide": true },
+            { "slotId": "s_reverseFly", "exerciseId": "og_reversePecDeck", "sets": 3, "reps": [12, 20], "rest": 60 },
+            { "slotId": "s_barbellCurl", "exerciseId": "og_barbellCurl", "sets": 3, "reps": [8, 12], "rest": 60 },
+            { "slotId": "s_dumbbellCurl", "exerciseId": "gym_dumbbellCurl", "sets": 3, "reps": [10, 15], "rest": 60 }
+          ]
+        },
+        {
+          "title": "放松",
+          "minutes": 6,
+          "items": [
+            { "slotId": "s_latStretch", "exerciseId": "gym_latStretch", "sets": 2, "seconds": 30, "perSide": true },
+            { "slotId": "s_forearmStretch", "exerciseId": "gym_forearmBicepsStretch", "sets": 2, "seconds": 30, "perSide": true },
+            { "slotId": "s_chestStretch", "exerciseId": "gym_chestStretch", "sets": 2, "seconds": 30, "perSide": true }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "strength",
+      "title": "腿 · 腹肌",
+      "focus": "股四头 / 臀腿内外侧 / 腹肌",
+      "sections": [
+        {
+          "title": "热身",
+          "minutes": 6,
+          "items": [
+            { "slotId": "s_walk", "exerciseId": "walk", "sets": 1, "seconds": 180 },
+            { "slotId": "s_hipOpener", "exerciseId": "gym_hipOpener", "sets": 1, "reps": [8, 8] },
+            { "slotId": "s_hipHinge", "exerciseId": "gym_bodyweightHipHinge", "sets": 1, "reps": [8, 8] }
+          ]
+        },
+        {
+          "title": "力量训练",
+          "minutes": 42,
+          "items": [
+            { "slotId": "s_barbellSquat", "exerciseId": "og_barbellSquat", "sets": 4, "reps": [6, 10], "rest": 150 },
+            { "slotId": "s_legExtension", "exerciseId": "og_legExtension", "sets": 3, "reps": [10, 15], "rest": 90 },
+            { "slotId": "s_hipAbduction", "exerciseId": "og_hipAbduction", "sets": 3, "reps": [12, 20], "rest": 60 },
+            { "slotId": "s_hipAdduction", "exerciseId": "og_hipAdduction", "sets": 3, "reps": [12, 20], "rest": 60 },
+            { "slotId": "s_hangingLegRaise", "exerciseId": "gym_hangingLegRaise", "sets": 3, "reps": [10, 15], "rest": 60 },
+            { "slotId": "s_cableCrunch", "exerciseId": "og_cableCrunch", "sets": 3, "reps": [12, 15], "rest": 60 }
+          ]
+        },
+        {
+          "title": "放松",
+          "minutes": 6,
+          "items": [
+            { "slotId": "s_quadStretch", "exerciseId": "gym_quadricepsStretch", "sets": 2, "seconds": 30, "perSide": true },
+            { "slotId": "s_gluteStretch", "exerciseId": "gym_gluteStretch", "sets": 2, "seconds": 30, "perSide": true },
+            { "slotId": "s_abStretch", "exerciseId": "gym_abdominalStretch", "sets": 2, "seconds": 30 }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "recovery",
+      "title": "主动恢复",
+      "focus": "慢走与舒展",
+      "sections": [
+        {
+          "title": "轻松走",
+          "minutes": 20,
+          "items": [
+            { "slotId": "s_walk", "exerciseId": "walk", "sets": 1, "seconds": 1200 }
+          ]
+        },
+        {
+          "title": "活动度",
+          "minutes": 10,
+          "items": [
+            { "slotId": "s_catCow", "exerciseId": "gym_catCow", "sets": 1, "reps": [8, 8] },
+            { "slotId": "s_openBook", "exerciseId": "openBook", "sets": 1, "reps": [6, 6], "perSide": true },
+            { "slotId": "s_hipFlexorStretch", "exerciseId": "gym_hipFlexorStretch", "sets": 2, "seconds": 20, "perSide": true },
+            { "slotId": "s_breathing", "exerciseId": "breathing", "sets": 1, "seconds": 120 }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "strength",
+      "title": "胸 · 肩中束 · 三头（重复）",
+      "focus": "胸肌 / 肩中束 / 肱三头肌",
+      "sections": [
+        {
+          "title": "热身",
+          "minutes": 6,
+          "items": [
+            { "slotId": "s_walk", "exerciseId": "walk", "sets": 1, "seconds": 180 },
+            { "slotId": "s_wallSlide", "exerciseId": "wallSlide", "sets": 1, "reps": [8, 8] },
+            { "slotId": "s_openBook", "exerciseId": "openBook", "sets": 1, "reps": [6, 6], "perSide": true }
+          ]
+        },
+        {
+          "title": "力量训练",
+          "minutes": 45,
+          "items": [
+            { "slotId": "s_barbellBench", "exerciseId": "og_barbellBench", "sets": 4, "reps": [6, 10], "rest": 120 },
+            { "slotId": "s_inclinePress", "exerciseId": "gym_inclinePress", "sets": 4, "reps": [8, 12], "rest": 90 },
+            { "slotId": "s_declinePress", "exerciseId": "og_machineDeclinePress", "sets": 3, "reps": [10, 15], "rest": 90 },
+            { "slotId": "s_dumbbellFly", "exerciseId": "og_dumbbellFly", "sets": 3, "reps": [10, 15], "rest": 60 },
+            { "slotId": "s_lateralRaise", "exerciseId": "gym_lateralRaise", "sets": 4, "reps": [12, 20], "rest": 60 },
+            { "slotId": "s_cablePushdown", "exerciseId": "og_cablePushdown", "sets": 3, "reps": [10, 15], "rest": 60 }
+          ]
+        },
+        {
+          "title": "放松",
+          "minutes": 6,
+          "items": [
+            { "slotId": "s_chestStretch", "exerciseId": "gym_chestStretch", "sets": 2, "seconds": 30, "perSide": true },
+            { "slotId": "s_tricepsStretch", "exerciseId": "gym_tricepsStretch", "sets": 2, "seconds": 30, "perSide": true },
+            { "slotId": "s_rearShoulderStretch", "exerciseId": "gym_crossBodyShoulderStretch", "sets": 2, "seconds": 30, "perSide": true }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "strength",
+      "title": "背 · 肩后束 · 二头（重复）",
+      "focus": "背阔肌 / 肩后束 / 肱二头肌",
+      "sections": [
+        {
+          "title": "热身",
+          "minutes": 6,
+          "items": [
+            { "slotId": "s_walk", "exerciseId": "walk", "sets": 1, "seconds": 180 },
+            { "slotId": "s_catCow", "exerciseId": "gym_catCow", "sets": 1, "reps": [8, 8] },
+            { "slotId": "s_openBook", "exerciseId": "openBook", "sets": 1, "reps": [6, 6], "perSide": true }
+          ]
+        },
+        {
+          "title": "力量训练",
+          "minutes": 50,
+          "items": [
+            { "slotId": "s_latPulldown", "exerciseId": "og_latPulldown", "sets": 4, "reps": [8, 12], "rest": 90 },
+            { "slotId": "s_neutralRow", "exerciseId": "og_neutralGripRow", "sets": 4, "reps": [8, 12], "rest": 90 },
+            { "slotId": "s_neutralPulldown", "exerciseId": "og_neutralGripPulldown", "sets": 3, "reps": [10, 15], "rest": 90 },
+            { "slotId": "s_singleArmRow", "exerciseId": "og_machineSingleArmRow", "sets": 3, "reps": [10, 15], "rest": 60, "perSide": true },
+            { "slotId": "s_reverseFly", "exerciseId": "og_reversePecDeck", "sets": 3, "reps": [12, 20], "rest": 60 },
+            { "slotId": "s_barbellCurl", "exerciseId": "og_barbellCurl", "sets": 3, "reps": [8, 12], "rest": 60 },
+            { "slotId": "s_dumbbellCurl", "exerciseId": "gym_dumbbellCurl", "sets": 3, "reps": [10, 15], "rest": 60 }
+          ]
+        },
+        {
+          "title": "放松",
+          "minutes": 6,
+          "items": [
+            { "slotId": "s_latStretch", "exerciseId": "gym_latStretch", "sets": 2, "seconds": 30, "perSide": true },
+            { "slotId": "s_forearmStretch", "exerciseId": "gym_forearmBicepsStretch", "sets": 2, "seconds": 30, "perSide": true },
+            { "slotId": "s_chestStretch", "exerciseId": "gym_chestStretch", "sets": 2, "seconds": 30, "perSide": true }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "strength",
+      "title": "可选强化：腹 · 肩 · 臂",
+      "focus": "状态好再练，累了就当休息日",
+      "sections": [
+        {
+          "title": "热身",
+          "minutes": 5,
+          "items": [
+            { "slotId": "s_walk", "exerciseId": "walk", "sets": 1, "seconds": 180 },
+            { "slotId": "s_wallSlide", "exerciseId": "wallSlide", "sets": 1, "reps": [8, 8] }
+          ]
+        },
+        {
+          "title": "强化训练",
+          "minutes": 24,
+          "items": [
+            { "slotId": "s_hangingLegRaise", "exerciseId": "gym_hangingLegRaise", "sets": 3, "reps": [10, 15], "rest": 60 },
+            { "slotId": "s_cableCrunch", "exerciseId": "og_cableCrunch", "sets": 3, "reps": [12, 15], "rest": 60 },
+            { "slotId": "s_lateralRaise", "exerciseId": "gym_lateralRaise", "sets": 3, "reps": [12, 20], "rest": 60 },
+            { "slotId": "s_dumbbellCurl", "exerciseId": "gym_dumbbellCurl", "sets": 3, "reps": [10, 15], "rest": 60 },
+            { "slotId": "s_overheadTriceps", "exerciseId": "gym_overheadTriceps", "sets": 3, "reps": [10, 15], "rest": 60 }
+          ]
+        },
+        {
+          "title": "放松",
+          "minutes": 5,
+          "items": [
+            { "slotId": "s_abStretch", "exerciseId": "gym_abdominalStretch", "sets": 2, "seconds": 30 },
+            { "slotId": "s_tricepsStretch", "exerciseId": "gym_tricepsStretch", "sets": 2, "seconds": 30, "perSide": true }
+          ]
+        }
+      ]
+    }
+  ]
+}

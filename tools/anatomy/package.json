@@ -4,7 +4,7 @@
   "version": "1.0.2",
   "scripts": {
     "build": "esbuild viewer.js --bundle --format=iife --target=safari17,chrome90 --minify --outfile=../../web/anatomy/viewer.js && node build-catalog.mjs",
-    "test": "node motions/v3-check.mjs && node rig-check.mjs && node motions/upper-anatomy-check.mjs && node motions/lower-check.mjs && node motions/recovery-validate.mjs"
+    "test": "node motions/v3-check.mjs && node rig-check.mjs && node motions/upper-anatomy-check.mjs && node motions/lower-check.mjs && node motions/recovery-validate.mjs && node motions/open-gym-check.mjs"
   },
   "dependencies": {
     "three": "0.180.0"

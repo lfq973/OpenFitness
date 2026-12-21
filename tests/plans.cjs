@@ -1,6 +1,6 @@
 'use strict';
 const assert = require('node:assert/strict');
-const { Plan: P, config, web } = require('../tools/check.cjs');
+const { Plan: P, config, web, catalog } = require('../tools/check.cjs');
 const start = '2028-02-28',
   days = 7;
 assert.equal(P.dayFor(start), 1);
@@ -157,6 +157,27 @@ const byDistance = sample();
 delete sampleItem(byDistance).seconds;
 sampleItem(byDistance).distanceM = 400;
 assert.equal(P.forDay(start, { start }, P.validate(byDistance)).sections[0].items[0].dose, '400 米');
+// Built-in text-only library entries must stay library entries, not personal custom moves.
+const textPlan = require('../web/plan.js').create(require(web('plans/schema.json')), [
+  ...catalog,
+  { id: 'textOnly', name: '靠墙静蹲', target: '股四头肌', setup: '背靠墙', action: '屈膝静蹲' },
+]);
+const textSample = sample();
+textSample.days[0].sections[0].items.push({
+  slotId: 'textOnly',
+  exerciseId: 'textOnly',
+  sets: 2,
+  reps: [10, 12],
+  rest: 60,
+});
+const textDay = textPlan.forDay(start, { start }, textSample);
+const textItem = textDay.sections[0].items.find((it) => it.move === 'textOnly');
+assert.equal(textItem.custom, null);
+assert.equal(textItem.source, null);
+assert.equal(textItem.motionId, '');
+assert.equal(textItem.name, '靠墙静蹲');
+assert.equal(textDay.sections[1].items[1].custom.name, '坐姿呼吸');
+assert.notEqual(textDay.sections[1].items[1].source, null);
 console.log(
   'PASS ' +
     count +

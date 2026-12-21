@@ -26,7 +26,7 @@ function phases(id) {
     if (k==='foamRollSequence') return [.13,.36,.65];
     if (k==='foamRollLowerSequence') return [.13,.46,.80];
     if (['walk','run','swim','inclineWalk'].includes(k))return [recipe[k]??.13,.33,.63];
-    return [recipe[k]??.42,0,.82];
+    return [recipe[k]??.42,0,k.startsWith('og')?.71:.82];
   }
   if(id==='inclineWalk')return [.03,.29,.54];
   if(id==='floorPress')return [.06,.20,.46];
